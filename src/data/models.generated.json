@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:11:12.186Z",
+  "generatedAt": "2026-12-09T19:56:17.709Z",
   "trackingSince": "2026-09-30",
   "quality": {
     "source": "LMArena (lmarena.ai) — CC BY 4.0",
@@ -967,6 +967,7 @@
         "web",
         "caching"
       ],
+      "deprecationDate": "2026-09-10",
       "firstSeenAt": null,
       "quality": {
         "overall": {
