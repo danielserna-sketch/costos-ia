@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:56:17.709Z",
+  "generatedAt": "2026-12-11T22:50:32.090Z",
   "trackingSince": "2026-09-30",
   "quality": {
     "source": "LMArena (lmarena.ai) — CC BY 4.0",
@@ -362,37 +362,6 @@
       "firstSeenAt": "2026-10-27"
     },
     {
-      "id": "gpt-6.2-astra",
-      "provider": "OpenAI",
-      "name": "GPT-6.2 Astra",
-      "inputPricePerMTokens": 8,
-      "outputPricePerMTokens": 40,
-      "contextWindow": 922000,
-      "tier": "OpenAI:gpt-astra",
-      "cachedInputPricePerMTokens": 0.4,
-      "cacheWritePricePerMTokens": 10,
-      "maxOutputTokens": 128000,
-      "inputModalities": [
-        "text",
-        "image",
-        "pdf"
-      ],
-      "capabilities": [
-        "tools",
-        "structured",
-        "reasoning",
-        "web",
-        "caching",
-        "computer"
-      ],
-      "longContextPricing": {
-        "thresholdTokens": 272000,
-        "inputPricePerMTokens": 16,
-        "outputPricePerMTokens": 60
-      },
-      "firstSeenAt": "2026-11-18"
-    },
-    {
       "id": "gpt-6.2-sol",
       "provider": "OpenAI",
       "name": "GPT-6.2 Sol",
@@ -422,6 +391,38 @@
         "outputPricePerMTokens": 15
       },
       "firstSeenAt": "2026-11-18"
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "provider": "OpenAI",
+      "name": "GPT-6.3 Astra",
+      "inputPricePerMTokens": 8,
+      "outputPricePerMTokens": 40,
+      "contextWindow": 922000,
+      "tier": "OpenAI:gpt-astra",
+      "cachedInputPricePerMTokens": 0.4,
+      "cacheWritePricePerMTokens": 10,
+      "maxOutputTokens": 128000,
+      "inputModalities": [
+        "text",
+        "image",
+        "pdf",
+        "audio"
+      ],
+      "capabilities": [
+        "tools",
+        "structured",
+        "reasoning",
+        "web",
+        "caching",
+        "computer"
+      ],
+      "longContextPricing": {
+        "thresholdTokens": 272000,
+        "inputPricePerMTokens": 16,
+        "outputPricePerMTokens": 60
+      },
+      "firstSeenAt": "2026-12-11"
     },
     {
       "id": "o3",
