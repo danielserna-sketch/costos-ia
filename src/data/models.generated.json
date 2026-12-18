@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:40:32.180Z",
+  "generatedAt": "2026-12-18T11:57:48.925Z",
   "trackingSince": "2026-09-30",
   "quality": {
     "source": "LMArena (lmarena.ai) — CC BY 4.0",
@@ -407,7 +407,8 @@
         "text",
         "image",
         "pdf",
-        "audio"
+        "audio",
+        "video"
       ],
       "capabilities": [
         "tools",
