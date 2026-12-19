@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T11:57:48.925Z",
+  "generatedAt": "2026-12-19T11:28:09.824Z",
   "trackingSince": "2026-09-30",
   "quality": {
     "source": "LMArena (lmarena.ai) — CC BY 4.0",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-18"
   },
   "models": [
     {
@@ -452,32 +452,32 @@
       "quality": {
         "overall": {
           "rating": 1410,
-          "votes": 58745,
+          "votes": 58747,
           "variant": "o3 (2025-04-16)"
         },
         "coding": {
           "rating": 1407,
-          "votes": 11552,
+          "votes": 11553,
           "variant": "o3 (2025-04-16)"
         },
         "hard_prompts": {
           "rating": 1402,
-          "votes": 25445,
+          "votes": 25449,
           "variant": "o3 (2025-04-16)"
         },
         "instruction_following": {
           "rating": 1368,
-          "votes": 15464,
+          "votes": 15463,
           "variant": "o3 (2025-04-16)"
         },
         "longer_query": {
           "rating": 1371,
-          "votes": 11484,
+          "votes": 11485,
           "variant": "o3 (2025-04-16)"
         },
         "multi_turn": {
           "rating": 1405,
-          "votes": 9637,
+          "votes": 9635,
           "variant": "o3 (2025-04-16)"
         }
       }
@@ -509,32 +509,32 @@
       "quality": {
         "overall": {
           "rating": 1353,
-          "votes": 44756,
+          "votes": 44758,
           "variant": "o4-mini (2025-04-16)"
         },
         "coding": {
           "rating": 1368,
-          "votes": 8629,
+          "votes": 8630,
           "variant": "o4-mini (2025-04-16)"
         },
         "hard_prompts": {
           "rating": 1350,
-          "votes": 19337,
+          "votes": 19339,
           "variant": "o4-mini (2025-04-16)"
         },
         "instruction_following": {
           "rating": 1320,
-          "votes": 11856,
+          "votes": 11860,
           "variant": "o4-mini (2025-04-16)"
         },
         "longer_query": {
           "rating": 1314,
-          "votes": 8603,
+          "votes": 8601,
           "variant": "o4-mini (2025-04-16)"
         },
         "multi_turn": {
           "rating": 1350,
-          "votes": 7734,
+          "votes": 7737,
           "variant": "o4-mini (2025-04-16)"
         }
       }
@@ -946,32 +946,32 @@
       "quality": {
         "overall": {
           "rating": 1432,
-          "votes": 51031,
+          "votes": 50999,
           "variant": "DeepSeek-V4-Flash"
         },
         "coding": {
           "rating": 1456,
-          "votes": 15039,
+          "votes": 15029,
           "variant": "DeepSeek-V4-Flash"
         },
         "hard_prompts": {
           "rating": 1443,
-          "votes": 34066,
+          "votes": 34039,
           "variant": "DeepSeek-V4-Flash"
         },
         "instruction_following": {
           "rating": 1421,
-          "votes": 17581,
+          "votes": 17565,
           "variant": "DeepSeek-V4-Flash"
         },
         "longer_query": {
           "rating": 1435,
-          "votes": 22776,
+          "votes": 22753,
           "variant": "DeepSeek-V4-Flash"
         },
         "multi_turn": {
           "rating": 1448,
-          "votes": 9238,
+          "votes": 9230,
           "variant": "DeepSeek-V4-Flash"
         }
       }
@@ -1001,32 +1001,32 @@
       "quality": {
         "overall": {
           "rating": 1452,
-          "votes": 56483,
+          "votes": 56434,
           "variant": "DeepSeek-V4-Pro"
         },
         "coding": {
           "rating": 1470,
-          "votes": 16808,
+          "votes": 16790,
           "variant": "DeepSeek-V4-Pro"
         },
         "hard_prompts": {
           "rating": 1462,
-          "votes": 37716,
+          "votes": 37673,
           "variant": "DeepSeek-V4-Pro"
         },
         "instruction_following": {
           "rating": 1446,
-          "votes": 19582,
+          "votes": 19553,
           "variant": "DeepSeek-V4-Pro"
         },
         "longer_query": {
           "rating": 1458,
-          "votes": 25262,
+          "votes": 25231,
           "variant": "DeepSeek-V4-Pro"
         },
         "multi_turn": {
           "rating": 1467,
-          "votes": 10204,
+          "votes": 10198,
           "variant": "DeepSeek-V4-Pro"
         }
       }
