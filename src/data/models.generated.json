@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T13:29:12.115Z",
+  "generatedAt": "2026-12-24T13:12:40.669Z",
   "trackingSince": "2026-09-30",
   "quality": {
     "source": "LMArena (lmarena.ai) — CC BY 4.0",
-    "publishedAt": "2026-12-20"
+    "publishedAt": "2026-12-23"
   },
   "models": [
     {
@@ -452,32 +452,32 @@
       "quality": {
         "overall": {
           "rating": 1410,
-          "votes": 58740,
+          "votes": 58727,
           "variant": "o3 (2025-04-16)"
         },
         "coding": {
           "rating": 1407,
-          "votes": 11554,
+          "votes": 11555,
           "variant": "o3 (2025-04-16)"
         },
         "hard_prompts": {
           "rating": 1402,
-          "votes": 25447,
+          "votes": 25445,
           "variant": "o3 (2025-04-16)"
         },
         "instruction_following": {
           "rating": 1368,
-          "votes": 15461,
+          "votes": 15460,
           "variant": "o3 (2025-04-16)"
         },
         "longer_query": {
           "rating": 1371,
-          "votes": 11480,
+          "votes": 11478,
           "variant": "o3 (2025-04-16)"
         },
         "multi_turn": {
           "rating": 1405,
-          "votes": 9639,
+          "votes": 9636,
           "variant": "o3 (2025-04-16)"
         }
       }
@@ -514,27 +514,27 @@
         },
         "coding": {
           "rating": 1368,
-          "votes": 8629,
+          "votes": 8633,
           "variant": "o4-mini (2025-04-16)"
         },
         "hard_prompts": {
           "rating": 1350,
-          "votes": 19339,
+          "votes": 19338,
           "variant": "o4-mini (2025-04-16)"
         },
         "instruction_following": {
           "rating": 1320,
-          "votes": 11858,
+          "votes": 11856,
           "variant": "o4-mini (2025-04-16)"
         },
         "longer_query": {
           "rating": 1314,
-          "votes": 8598,
+          "votes": 8602,
           "variant": "o4-mini (2025-04-16)"
         },
         "multi_turn": {
           "rating": 1350,
-          "votes": 7739,
+          "votes": 7742,
           "variant": "o4-mini (2025-04-16)"
         }
       }
@@ -951,27 +951,27 @@
         },
         "coding": {
           "rating": 1457,
-          "votes": 15015,
+          "votes": 15016,
           "variant": "DeepSeek-V4-Flash"
         },
         "hard_prompts": {
           "rating": 1443,
-          "votes": 34022,
+          "votes": 34025,
           "variant": "DeepSeek-V4-Flash"
         },
         "instruction_following": {
           "rating": 1421,
-          "votes": 17557,
+          "votes": 17561,
           "variant": "DeepSeek-V4-Flash"
         },
         "longer_query": {
-          "rating": 1435,
-          "votes": 22734,
+          "rating": 1434,
+          "votes": 22744,
           "variant": "DeepSeek-V4-Flash"
         },
         "multi_turn": {
           "rating": 1448,
-          "votes": 9228,
+          "votes": 9236,
           "variant": "DeepSeek-V4-Flash"
         }
       }
@@ -1001,32 +1001,32 @@
       "quality": {
         "overall": {
           "rating": 1452,
-          "votes": 56385,
+          "votes": 56377,
           "variant": "DeepSeek-V4-Pro"
         },
         "coding": {
           "rating": 1470,
-          "votes": 16782,
+          "votes": 16780,
           "variant": "DeepSeek-V4-Pro"
         },
         "hard_prompts": {
           "rating": 1462,
-          "votes": 37656,
+          "votes": 37669,
           "variant": "DeepSeek-V4-Pro"
         },
         "instruction_following": {
           "rating": 1446,
-          "votes": 19546,
+          "votes": 19548,
           "variant": "DeepSeek-V4-Pro"
         },
         "longer_query": {
           "rating": 1458,
-          "votes": 25206,
+          "votes": 25209,
           "variant": "DeepSeek-V4-Pro"
         },
         "multi_turn": {
           "rating": 1467,
-          "votes": 10191,
+          "votes": 10201,
           "variant": "DeepSeek-V4-Pro"
         }
       }
